@@ -33,6 +33,7 @@ Libraries Used:
 * mbed RTOS: http://os.mbed.com/users/mbed_official/code/mbed-rtos/
 * MPR121 touch keypad: import the mpr121.cpp and mpr121.h files in the repo to your project
 ### Schematic
+![image](https://github.com/arinashah30/ECE4180_Final_Project/assets/101674938/a5a4aa1c-16ec-49fa-8c55-7caace4cfe61)
 
 
 ### Demo
